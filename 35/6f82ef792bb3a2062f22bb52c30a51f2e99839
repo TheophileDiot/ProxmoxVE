@@ -1,0 +1,19 @@
+ct/bunkerweb.sh
+  s_d7c030529534f6::t_64b8f9f094c4b8 44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "356f82ef792bb3a2062f22bb52c30a51f2e99839",
+  "prompts": {},
+  "sessions": {
+    "s_d7c030529534f6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aa907e53-3e12-4983-9e72-e96f58cc18af",
+        "model": "unknown"
+      },
+      "human_author": "TheophileDiot <tdiot@bunkerity.com>"
+    }
+  }
+}
